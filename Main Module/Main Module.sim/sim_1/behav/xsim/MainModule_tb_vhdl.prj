@@ -1,0 +1,27 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/ALU32/ALU32.srcs/sources_1/new/Alu32.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Alu Decoder/Alu Decoder.srcs/sources_1/new/AluDec.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/RegisterFile/RegisterFile.srcs/sources_1/new/Components.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/D_FlipFlop/D_FlipFlop.srcs/sources_1/new/D_FlipFlop.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/new/Datapath_Package.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/DataPath/DataPath.srcs/sources_1/new/DataPath.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Decoder/Decoder.srcs/sources_1/new/Decoder.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/MIPS/MIPS.srcs/sources_1/new/MIPS_Package.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/MIPS/MIPS.srcs/sources_1/new/MIPS.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Main Controller/Main Controller.srcs/sources_1/new/MainControllerPackage.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Main Controller/Main Controller.srcs/sources_1/new/MainController.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Main Decoder/Main Decoder.srcs/sources_1/new/MainDec.vhd" \
+"../../../../Main Module.srcs/sources_1/new/MainModule_Package.vhd" \
+"../../../../Main Module.srcs/sources_1/new/MainModule.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Mux2/Mux2.srcs/sources_1/new/Mux2.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Mux32/Mux32.srcs/sources_1/new/Mux32.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/RegisterFile/RegisterFile.srcs/sources_1/new/RegisterFile.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Shift left/Shift left.srcs/sources_1/new/Shiftleft.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/Sign Extension/Sign Extension.srcs/sources_1/new/SignExt.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/dmem.vhd" \
+"../../../../Main Module.srcs/sources_1/imports/logic design and co/imem.vhd" \
+"../../../../Main Module.srcs/sim_1/new/MainModule_tb.vhd" \
+
+# Do not sort compile order
+nosort

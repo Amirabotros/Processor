@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+Failure: NO-ERRORS: Simulation succeeded
+Time: 170 ns  Iteration: 1  Process: /MainModule_tb/check_process  File: D:/logic design and co/Main Module/Main Module.srcs/sim_1/new/MainModule_tb.vhd
+$finish called at time : 170 ns : File "D:/logic design and co/Main Module/Main Module.srcs/sim_1/new/MainModule_tb.vhd" Line 63

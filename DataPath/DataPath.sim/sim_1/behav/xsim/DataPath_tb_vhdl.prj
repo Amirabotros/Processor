@@ -1,0 +1,17 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/ALU32/ALU32.srcs/sources_1/new/Alu32.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/RegisterFile/RegisterFile.srcs/sources_1/new/Components.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/D_FlipFlop/D_FlipFlop.srcs/sources_1/new/D_FlipFlop.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/CpuPart1/CpuPart1.srcs/sources_1/new/Datapath_Package.vhd" \
+"../../../../DataPath.srcs/sources_1/new/DataPath.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/Decoder/Decoder.srcs/sources_1/new/Decoder.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/Mux2/Mux2.srcs/sources_1/new/Mux2.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/Mux32/Mux32.srcs/sources_1/new/Mux32.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/RegisterFile/RegisterFile.srcs/sources_1/new/RegisterFile.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/Shift left/Shift left.srcs/sources_1/new/Shiftleft.vhd" \
+"../../../../DataPath.srcs/sources_1/imports/logic design and co/Sign Extension/Sign Extension.srcs/sources_1/new/SignExt.vhd" \
+"../../../../DataPath.srcs/sim_1/new/DataPath_tb.vhd" \
+
+# Do not sort compile order
+nosort

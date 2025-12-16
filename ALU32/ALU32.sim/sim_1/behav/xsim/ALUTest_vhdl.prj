@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../ALU32.srcs/sources_1/new/Alu32.vhd" \
+"../../../../ALU32.srcs/sim_1/imports/Downloads/alutest.vhd" \
+
+# Do not sort compile order
+nosort
